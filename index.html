@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Élite Culinaire — Los 20 Mejores Restaurantes de Europa</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#fdfbf7',
+                            100: '#fbf7ed',
+                            200: '#f4ebd2',
+                            300: '#ebdcb2',
+                            400: '#dec78a',
+                            500: '#cca95f',
+                            600: '#b68d40', // Golden accent
+                            700: '#9b7132',
+                            800: '#7c5828',
+                            900: '#543b1c',
+                        },
+                        prestige: {
+                            950: '#0a0a0c', // Deep near-black
+                            900: '#121216', // Dark zinc card
+                            800: '#1e1e24',
+                            700: '#2d2d35',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #f4ebd2 0%, #b68d40 50%, #cca95f 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .gold-border-glow {
+            box-shadow: 0 0 25px rgba(182, 141, 64, 0.15);
+        }
+        .glass-panel {
+            background: rgba(18, 18, 22, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(182, 141, 64, 0.1);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0a0a0c;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #b68d40;
+            border-radius: 3px;
+        }
+        /* Map Pin Animation */
+        @keyframes pulse-gold {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.3); opacity: 0.7; }
+        }
+        .map-pin {
+            animation: pulse-gold 3s infinite ease-in-out;
+            transition: all 0.3s ease;
+        }
+        .map-pin:hover {
+            transform: scale(1.5);
+            fill: #f4ebd2;
+            filter: drop-shadow(0 0 8px #b68d40);
+        }
+    </style>
+</head>
+<body class="bg-prestige-950 text-stone-200 font-sans antialiased custom-scrollbar">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 w-full z-50 transition-all duration-300 glass-panel border-b border-gold-600/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <span class="font-serif text-2xl tracking-widest text-gold-500 font-bold">L'ÉLITE CULINAIRE</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-xs uppercase tracking-widest text-stone-400 font-medium">
+                <a href="#hero" class="hover:text-gold-400 transition-colors">Inicio</a>
+                <a href="#interactive-map" class="hover:text-gold-400 transition-colors">Mapa de Europa</a>
+                <a href="#ranking" class="hover:text-gold-400 transition-colors">La Lista 2026</a>
+                <a href="#critics" class="hover:text-gold-400 transition-colors">Comité de Críticos</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <span class="text-xs px-3 py-1 border border-gold-600/30 text-gold-400 rounded-full bg-gold-900/10 font-serif italic">Prestige 2026</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+        <!-- Background elements -->
+        <div class="absolute inset-0 z-0 bg-[url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center opacity-15"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-prestige-950 via-prestige-950/80 to-transparent z-10"></div>
+        
+        <div class="relative z-20 max-w-5xl mx-auto text-center px-6 py-12 flex flex-col items-center">
+            <div class="mb-4 inline-flex items-center justify-center space-x-2 border border-gold-500/20 px-4 py-1.5 rounded-full bg-prestige-900/50 backdrop-blur">
+                <svg class="w-4 h-4 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <span class="text-xs tracking-widest uppercase text-gold-300">Guía de Alta Cocina Europea 2026</span>
+            </div>
+            
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-6 leading-none">
+                El Prestigio <br/>
+                <span class="gold-gradient-text">Hecho Sabor</span>
+            </h1>
+            
+            <p class="max-w-2xl text-stone-400 text-base md:text-xl font-light leading-relaxed mb-10">
+                La meticulosa selección de los veinte templos culinarios que definen la vanguardia y el patrimonio sensorial de nuestro continente. Evaluado por las voces más autorizadas de la crítica internacional.
+            </p>
+
+            <!-- Featured No 1 Teaser -->
+            <div class="w-full max-w-3xl glass-panel p-6 rounded-2xl border-gold-500/30 flex flex-col md:flex-row items-center gap-6 gold-border-glow hover:border-gold-500/50 transition-all duration-300">
+                <div class="relative w-full md:w-1/3 h-40 rounded-lg overflow-hidden flex-shrink-0">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="La Ilustración de Boadilla del Monte" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-prestige-950 via-transparent to-transparent"></div>
+                    <span class="absolute top-2 left-2 bg-gold-600 text-prestige-950 text-xs font-serif font-bold px-3 py-1 rounded-full">Nº 1 DE EUROPA</span>
+                </div>
+                <div class="text-left flex-1">
+                    <div class="flex items-center space-x-2 text-gold-500 text-xs tracking-wider uppercase font-semibold mb-1">
+                        <span>España</span>
+                        <span>•</span>
+                        <span>Boadilla del Monte</span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-stone-100 hover:text-gold-300 transition-colors cursor-pointer" onclick="openDetails(1)">La Ilustración</h3>
+                    <p class="text-stone-400 text-sm italic mt-2 line-clamp-2">
+                        "Un hito absoluto en la historia de la gastronomía contemporánea... Boadilla del Monte se consagra como el epicentro intelectual del sabor."
+                    </p>
+                    <div class="mt-3 flex justify-between items-center">
+                        <span class="text-xs text-stone-500 italic">— Elena Rostova, L'Élite Culinaire</span>
+                        <button onclick="openDetails(1)" class="text-xs text-gold-500 hover:text-gold-400 transition-colors uppercase tracking-wider font-semibold flex items-center space-x-1">
+                            <span>Descubrir la Obra Maestra</span>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 flex flex-col sm:flex-row gap-4">
+                <a href="#ranking" class="px-8 py-3.5 bg-gold-600 hover:bg-gold-700 text-prestige-950 font-semibold tracking-wider text-sm rounded-lg transition-all duration-300 uppercase shadow-lg shadow-gold-900/20">
+                    Ver el Listado de Honor
+                </a>
+                <a href="#interactive-map" class="px-8 py-3.5 border border-gold-500/30 hover:border-gold-500/70 text-stone-300 hover:text-gold-300 bg-prestige-900/30 rounded-lg transition-all duration-300 text-sm uppercase tracking-wider">
+                    Explorar Mapa Interactivo
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Interactive Map -->
+    <section id="interactive-map" class="py-24 border-t border-gold-600/10 bg-prestige-950 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mb-4">Cartografía de la Excelencia</h2>
+                <div class="w-16 h-0.5 bg-gold-500 mx-auto mb-6"></div>
+                <p class="text-stone-400 font-light">
+                    Explore la distribución geográfica de los 20 mejores restaurantes de Europa. Pase el cursor sobre los núcleos culinarios para previsualizar los galardonados de cada territorio.
+                </p>
+            </div>
+
+            <!-- Map Layout Wrapper -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- SVG European Conceptual Map -->
+                <div class="lg:col-span-8 glass-panel p-4 md:p-8 rounded-2xl border-gold-600/10 flex justify-center items-center relative min-h-[400px] md:min-h-[500px]">
+                    <!-- Schematic SVG Map of Europe (Stylized for UI/UX) -->
+                    <svg viewBox="0 0 800 600" class="w-full h-auto max-w-2xl text-stone-600 fill-stone-800/40 opacity-70">
+                        <!-- Abstract landmass outlines for styling -->
+                        <path d="M 250 80 Q 230 110 200 130 T 150 170 T 110 220 T 100 270 T 140 320 T 170 380 T 140 450 T 120 500 T 180 520 T 250 490 T 280 430 T 320 380 T 360 350 T 400 370 T 450 390 T 520 350 T 580 320 T 630 250 T 680 180 T 700 100 T 600 80 T 500 120 T 400 90 T 300 70 Z" class="fill-prestige-900 stroke-prestige-800" stroke-width="2"/>
+                        <!-- UK / Ireland outline -->
+                        <path d="M 120 180 Q 140 140 160 120 T 180 160 T 190 200 T 150 240 T 110 220 Z" class="fill-prestige-900/60 stroke-prestige-800" stroke-width="1.5"/>
+                        <!-- Italy outline -->
+                        <path d="M 360 380 Q 380 420 400 460 T 450 510 T 480 530 T 490 510 T 440 450 T 400 390 Z" class="fill-prestige-900/60 stroke-prestige-800" stroke-width="1.5"/>
+                        <!-- Iberia outline -->
+                        <path d="M 140 450 Q 180 420 220 420 T 250 450 T 230 520 T 170 520 Z" class="fill-prestige-900/80 stroke-prestige-800" stroke-width="1.5"/>
+                        <!-- Scandinavia -->
+                        <path d="M 280 70 Q 350 40 420 30 T 400 100 T 360 160 T 320 180 Z" class="fill-prestige-900/50 stroke-prestige-800" stroke-width="1.5"/>
+
+                        <!-- Grid Grid Lines for design depth -->
+                        <line x1="0" y1="100" x2="800" y2="100" stroke="rgba(182,141,64,0.05)" stroke-dasharray="5,5" />
+                        <line x1="0" y1="200" x2="800" y2="200" stroke="rgba(182,141,64,0.05)" stroke-dasharray="5,5" />
+                        <line x1="0" y1="300" x2="800" y2="300" stroke="rgba(182,141,64,0.05)" stroke-dasharray="5,5" />
+                        <line x1="0" y1="400" x2="800" y2="400" stroke="rgba(182,141,64,0.05)" stroke-dasharray="5,5" />
+                        <line x1="0" y1="500" x2="800" y2="500" stroke="rgba(182,141,64,0.05)" stroke-dasharray="5,5" />
+                        <line x1="200" y1="0" x2="200" y2="600" stroke="rgba(182,141,64,0.05)" stroke-dasharray="5,5" />
+                        <line x1="400" y1="0" x2="400" y2="600" stroke="rgba(182,141,64,0.05)" stroke-dasharray="5,5" />
+                        <line x1="600" y1="0" x2="600" y2="600" stroke="rgba(182,141,64,0.05)" stroke-dasharray="5,5" />
+
+                        <!-- Interactive Golden Pins (representing coordinate positions for our cities) -->
+                        <!-- 1. Boadilla del Monte / Madrid (España) -->
+                        <circle cx="185" cy="460" r="10" class="map-pin fill-gold-500 cursor-pointer text-gold-500" onclick="focusOnRestaurant(1)" onmouseover="showPinTooltip(event, 'La Ilustración (Nº 1)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 2. París (Francia) -->
+                        <circle cx="280" cy="310" r="7" class="map-pin fill-gold-500/80 cursor-pointer text-gold-500" onclick="focusOnRestaurant(2)" onmouseover="showPinTooltip(event, 'L\'Élysée Céleste (Nº 2)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 3. Florencia (Italia) -->
+                        <circle cx="390" cy="390" r="7" class="map-pin fill-gold-500/80 cursor-pointer text-gold-500" onclick="focusOnRestaurant(3)" onmouseover="showPinTooltip(event, 'Il Duomo d\'Oro (Nº 3)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 4. Londres (UK) -->
+                        <circle cx="230" cy="240" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(4)" onmouseover="showPinTooltip(event, 'The Alchemist\'s Library (Nº 4)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 5. Oslo (Noruega) -->
+                        <circle cx="330" cy="110" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(5)" onmouseover="showPinTooltip(event, 'Nordic Fjord & Fire (Nº 5)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 6. Viena (Austria) -->
+                        <circle cx="430" cy="300" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(6)" onmouseover="showPinTooltip(event, 'Schloss Bellevue (Nº 6)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 7. Salzburgo (Austria) -->
+                        <circle cx="410" cy="320" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(7)" onmouseover="showPinTooltip(event, 'Amadeus & Co. (Nº 7)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 8. Lisboa (Portugal) -->
+                        <circle cx="120" cy="480" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(8)" onmouseover="showPinTooltip(event, 'Oceano (Nº 8)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 9. Atenas (Grecia) -->
+                        <circle cx="560" cy="490" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(9)" onmouseover="showPinTooltip(event, 'Aether (Nº 9)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 10. Ámsterdam (Países Bajos) -->
+                        <circle cx="295" cy="240" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(10)" onmouseover="showPinTooltip(event, 'De Goudse Tulp (Nº 10)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 11. Múnich (Alemania) -->
+                        <circle cx="370" cy="310" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(11)" onmouseover="showPinTooltip(event, 'Kaiser\'s Tafel (Nº 11)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 12. Estocolmo (Suecia) -->
+                        <circle cx="390" cy="110" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(12)" onmouseover="showPinTooltip(event, 'Svenska Hav (Nº 12)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 13. Bruselas (Bélgica) -->
+                        <circle cx="275" cy="270" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(13)" onmouseover="showPinTooltip(event, 'Zelda\'s Atelier (Nº 13)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 14. Budapest (Hungría) -->
+                        <circle cx="480" cy="315" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(14)" onmouseover="showPinTooltip(event, 'Danubio Azul (Nº 14)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 15. Dublín (Irlanda) -->
+                        <circle cx="150" cy="200" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(15)" onmouseover="showPinTooltip(event, 'The Celtic Hearth (Nº 15)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 16. Cracovia (Polonia) -->
+                        <circle cx="490" cy="260" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(16)" onmouseover="showPinTooltip(event, 'Kraków Kronika (Nº 16)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 17. Zúrich (Suiza) -->
+                        <circle cx="340" cy="335" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(17)" onmouseover="showPinTooltip(event, 'Helvetia Peak (Nº 17)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 18. Como (Italia) -->
+                        <circle cx="360" cy="360" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(18)" onmouseover="showPinTooltip(event, 'La Terrazza Sul Lago (Nº 18)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 19. Lyon (Francia) -->
+                        <circle cx="300" cy="350" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(19)" onmouseover="showPinTooltip(event, 'L\'Atelier d\'Artiste (Nº 19)')" onmouseout="hidePinTooltip()"/>
+                        <!-- 20. Madrid (España) -->
+                        <circle cx="185" cy="480" r="7" class="map-pin fill-gold-500/80 cursor-pointer" onclick="focusOnRestaurant(20)" onmouseover="showPinTooltip(event, 'Iberia Real (Nº 20)')" onmouseout="hidePinTooltip()"/>
+                    </svg>
+
+                    <!-- Absolute Tooltip for Pins -->
+                    <div id="map-tooltip" class="absolute hidden bg-prestige-900 border border-gold-500 text-stone-100 text-xs py-1.5 px-3 rounded-lg pointer-events-none shadow-xl z-30 transition-opacity duration-150"></div>
+                </div>
+
+                <!-- Side Banner Map Info -->
+                <div class="lg:col-span-4 space-y-6">
+                    <div class="glass-panel p-6 rounded-2xl border-gold-600/10">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-2.5 h-2.5 bg-gold-500 rounded-full animate-ping"></div>
+                            <h4 class="font-serif text-lg font-bold text-gold-400">Boadilla del Monte en el Foco</h4>
+                        </div>
+                        <p class="text-sm text-stone-300 leading-relaxed mb-4">
+                            La guía de este año consagra a la península ibérica y, en particular, al término madrileño de Boadilla del Monte con la máxima distinción. <strong>La Ilustración</strong> ha roto todos los moldes con su propuesta de neo-gastronomía intelectual.
+                        </p>
+                        <div class="bg-prestige-950/50 p-4 rounded-lg border border-gold-600/10 text-xs space-y-2">
+                            <div class="flex justify-between"><span class="text-stone-500">Nº 1 Destacado:</span> <span class="text-gold-400 font-bold">La Ilustración</span></div>
+                            <div class="flex justify-between"><span class="text-stone-500">Chef de Cuisine:</span> <span class="text-stone-300">Alejandro Sola</span></div>
+                            <div class="flex justify-between"><span class="text-stone-500">Calificación Global:</span> <span class="text-stone-300">5.0 / 5.0 (Soberbio)</span></div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-gold-900/10 to-prestige-900 border border-gold-500/20 p-6 rounded-2xl">
+                        <h4 class="font-serif text-sm font-bold tracking-widest text-gold-400 uppercase mb-2">Comité Evaluador</h4>
+                        <p class="text-xs text-stone-400 leading-relaxed">
+                            Nuestros críticos han viajado de forma estrictamente anónima, costeando la totalidad de sus menús para certificar una imparcialidad absoluta.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main List / Interactive Search & Filters -->
+    <section id="ranking" class="py-24 border-t border-gold-600/10 bg-prestige-900/20">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-widest text-gold-500 font-semibold">Gourmet Selection</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mt-2 mb-4">La Tabla de Honor</h2>
+                <div class="w-16 h-0.5 bg-gold-500 mx-auto mb-6"></div>
+                <p class="text-stone-400 font-light">
+                    Filtre y ordene los destinos gastronómicos más codiciados del mundo. Acceda al veredicto de los críticos especializados para cada restaurante.
+                </p>
+            </div>
+
+            <!-- Filters Bar -->
+            <div class="glass-panel p-6 rounded-2xl border-gold-600/10 mb-12 flex flex-col lg:flex-row gap-6 justify-between items-center">
+                <!-- Search -->
+                <div class="relative w-full lg:max-w-xs">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-stone-500">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    </span>
+                    <input type="text" id="search-input" oninput="applyFilters()" placeholder="Buscar restaurante, ciudad o chef..." class="w-full bg-prestige-950/80 border border-gold-500/15 rounded-lg pl-10 pr-4 py-2.5 text-sm text-stone-100 placeholder-stone-500 focus:outline-none focus:border-gold-500/50 transition-all">
+                </div>
+
+                <!-- Country Selector Chips -->
+                <div class="flex flex-wrap gap-2 justify-center w-full lg:w-auto" id="country-filters-container">
+                    <!-- Loaded dynamically via JavaScript -->
+                </div>
+
+                <!-- Sort dropdown -->
+                <div class="flex items-center space-x-3 w-full lg:w-auto justify-end">
+                    <span class="text-xs uppercase tracking-wider text-stone-400">Ordenar por</span>
+                    <select id="sort-select" onchange="applyFilters()" class="bg-prestige-950 border border-gold-500/15 rounded-lg px-4 py-2 text-xs text-stone-300 focus:outline-none focus:border-gold-500/50">
+                        <option value="rank-asc">Ranking (1 - 20)</option>
+                        <option value="rating-desc">Mejor Calificación</option>
+                        <option value="price-desc">Precio (Mayor a Menor)</option>
+                        <option value="price-asc">Precio (Menor a Mayor)</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Grid Items -->
+            <div id="restaurants-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Dynamically loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Committee of Critics Spotlight Section -->
+    <section id="critics" class="py-24 border-t border-gold-600/10 bg-prestige-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-widest text-gold-500 font-semibold">El Comité Evaluador</span>
+                <h2 class="font-serif text-4xl md:text-5xl font-bold mt-2 mb-4">Los Jueces de la Alta Cocina</h2>
+                <div class="w-16 h-0.5 bg-gold-500 mx-auto mb-6"></div>
+                <p class="text-stone-400 font-light">
+                    Conoce a las figuras de influencia global cuyas valoraciones dictan el destino de los proyectos gastronómicos del más alto nivel.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Critic 1 -->
+                <div class="glass-panel p-6 rounded-2xl border-gold-600/10 text-center hover:border-gold-500/30 transition-all duration-300">
+                    <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-2 border-gold-500/20">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="Elena Rostova" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-stone-100">Elena Rostova</h4>
+                    <p class="text-xs text-gold-500 mb-3">Directora de 'L'Élite Culinaire'</p>
+                    <p class="text-xs text-stone-400 italic">"Busco la tensión dramática en el plato. El contraste de lo rústico y el hiper-refinamiento."</p>
+                </div>
+
+                <!-- Critic 2 -->
+                <div class="glass-panel p-6 rounded-2xl border-gold-600/10 text-center hover:border-gold-500/30 transition-all duration-300">
+                    <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-2 border-gold-500/20">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="Sir Alistair Montgomery" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-stone-100">Sir Alistair Montgomery</h4>
+                    <p class="text-xs text-gold-500 mb-3">Crítico Senior de 'The London Journal'</p>
+                    <p class="text-xs text-stone-400 italic">"El clasicismo no está reñido con la vanguardia, siempre que la técnica sea impecable."</p>
+                </div>
+
+                <!-- Critic 3 -->
+                <div class="glass-panel p-6 rounded-2xl border-gold-600/10 text-center hover:border-gold-500/30 transition-all duration-300">
+                    <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-2 border-gold-500/20">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80" alt="Sofia Lombardi" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-stone-100">Sofia Lombardi</h4>
+                    <p class="text-xs text-gold-500 mb-3">Columnista Gourmet de 'Il Sole'</p>
+                    <p class="text-xs text-stone-400 italic">"La tierra debe hablar. Si un plato no me traslada a su origen, la técnica ha fracasado."</p>
+                </div>
+
+                <!-- Critic 4 -->
+                <div class="glass-panel p-6 rounded-2xl border-gold-600/10 text-center hover:border-gold-500/30 transition-all duration-300">
+                    <div class="w-24 h-24 rounded-full overflow-hidden mx-auto mb-4 border-2 border-gold-500/20">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="Jean-Luc Picard" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-serif text-lg font-bold text-stone-100">Jean-Luc Picard</h4>
+                    <p class="text-xs text-gold-500 mb-3">Fundador de 'La Voix Gastronomique'</p>
+                    <p class="text-xs text-stone-400 italic">"La sencillez es el disfraz más complejo. Valoro la honestidad de los sabores desnudos."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-prestige-950 border-t border-gold-600/10 py-12 text-stone-500 text-xs">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="space-y-2 text-center md:text-left">
+                <span class="font-serif text-lg tracking-widest text-gold-500 font-bold">L'ÉLITE CULINAIRE</span>
+                <p>© 2026 L'Élite Culinaire. Todos los derechos reservados. Edición Europa.</p>
+            </div>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-gold-400 transition-colors">Términos de Servicio VIP</a>
+                <a href="#" class="hover:text-gold-400 transition-colors">Política de Privacidad</a>
+                <a href="#" class="hover:text-gold-400 transition-colors">Contacto de Prensa</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ================= MODALS & DRAWERS ================= -->
+
+    <!-- Restaurant Detail Modal -->
+    <div id="restaurant-modal" class="fixed inset-0 z-50 overflow-y-auto hidden" aria-labelledby="modal-title" role="dialog" aria-modal="true">
+        <div class="flex items-center justify-center min-h-screen pt-4 px-4 pb-20 text-center sm:block sm:p-0">
+            <!-- Background overlay -->
+            <div class="fixed inset-0 bg-prestige-950/90 transition-opacity backdrop-blur-sm" onclick="closeModal()"></div>
+
+            <!-- Modal Content Holder -->
+            <div class="inline-block align-bottom glass-panel rounded-2xl text-left overflow-hidden shadow-2xl transform transition-all sm:my-8 sm:align-middle sm:max-w-4xl sm:w-full border border-gold-500/30">
+                <div class="relative">
+                    <!-- Hero image modal background -->
+                    <div id="modal-image" class="w-full h-72 md:h-96 bg-cover bg-center relative">
+                        <div class="absolute inset-0 bg-gradient-to-t from-prestige-900 via-prestige-900/60 to-transparent"></div>
+                        <!-- Close button -->
+                        <button onclick="closeModal()" class="absolute top-4 right-4 bg-prestige-950/80 hover:bg-gold-600 hover:text-prestige-950 text-stone-100 p-2 rounded-full border border-gold-500/20 transition-all">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                        </button>
+                    </div>
+
+                    <!-- Modal Body -->
+                    <div class="px-6 md:px-10 pb-10 pt-4 relative -mt-20 z-10">
+                        <div class="flex flex-wrap items-center space-x-3 mb-2">
+                            <span id="modal-rank-badge" class="bg-gold-600 text-prestige-950 text-xs font-serif font-bold px-3 py-1 rounded">RANK Nº 1</span>
+                            <span id="modal-location" class="text-xs uppercase tracking-widest text-gold-400 font-bold">España • Boadilla del Monte</span>
+                            <div id="modal-stars-container" class="flex text-gold-500 space-x-0.5"></div>
+                        </div>
+
+                        <h2 id="modal-name" class="font-serif text-3xl md:text-5xl font-bold text-stone-100 mb-2">La Ilustración</h2>
+                        <p id="modal-chef-tag" class="text-stone-400 text-sm italic mb-6">Chef de Cuisine: <span class="text-gold-400 font-semibold">Alejandro Sola</span></p>
+
+                        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                            <!-- Left Column: Critique and Specialty -->
+                            <div class="lg:col-span-2 space-y-6 border-r border-gold-600/10 pr-0 lg:pr-8">
+                                <div>
+                                    <h4 class="font-serif text-xs uppercase tracking-widest text-gold-400 font-bold mb-3 border-b border-gold-500/20 pb-2">Crítica del Especialista</h4>
+                                    <p id="modal-review" class="text-stone-300 text-sm md:text-base leading-relaxed italic">
+                                        "Un hito absoluto en la historia de la gastronomía contemporánea..."
+                                    </p>
+                                    <p id="modal-critic-signature" class="text-xs text-gold-500 font-semibold mt-3 text-right">
+                                        — Elena Rostova, L'Élite Culinaire
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <h4 class="font-serif text-xs uppercase tracking-widest text-gold-400 font-bold mb-3 border-b border-gold-500/20 pb-2">El Sello de la Casa (Plato Estrella)</h4>
+                                    <p id="modal-specialty" class="text-stone-200 font-medium text-sm">
+                                        Sinfonía de Otoño en Encinar (Trufa silvestre y emulsión de piñón ibérico)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Right Column: Menu Sample and VIP Booking Mock -->
+                            <div class="space-y-6">
+                                <div>
+                                    <h4 class="font-serif text-xs uppercase tracking-widest text-gold-400 font-bold mb-3 border-b border-gold-500/20 pb-2">Menú de Degustación Exclusivo</h4>
+                                    <ul id="modal-menu-list" class="space-y-2 text-xs text-stone-400 list-disc list-inside">
+                                        <!-- Loaded by JS -->
+                                    </ul>
+                                </div>
+
+                                <div class="bg-prestige-950/80 p-4 rounded-xl border border-gold-500/20">
+                                    <h4 class="font-serif text-xs uppercase tracking-widest text-gold-400 font-bold mb-3">Solicitar Reserva VIP</h4>
+                                    <form onsubmit="handleBooking(event)" class="space-y-3">
+                                        <div>
+                                            <label class="block text-[10px] text-stone-500 uppercase tracking-wider mb-1">Nombre Completo</label>
+                                            <input type="text" required class="w-full bg-prestige-900 border border-gold-500/15 rounded px-2.5 py-1.5 text-xs text-stone-200 focus:outline-none focus:border-gold-500">
+                                        </div>
+                                        <div>
+                                            <label class="block text-[10px] text-stone-500 uppercase tracking-wider mb-1">Fecha Preferente</label>
+                                            <input type="date" required class="w-full bg-prestige-900 border border-gold-500/15 rounded px-2.5 py-1.5 text-xs text-stone-200 focus:outline-none focus:border-gold-500">
+                                        </div>
+                                        <button type="submit" class="w-full bg-gold-600 hover:bg-gold-700 text-prestige-950 font-bold py-2 text-xs uppercase tracking-widest rounded transition-all">
+                                            Solicitar Concierge VIP
+                                        </button>
+                                    </form>
+                                    <div id="booking-success" class="hidden text-[10px] text-emerald-400 text-center mt-2">
+                                        ✓ Solicitud enviada al servicio Concierge L'Élite Culinaire. Nos pondremos en contacto a la brevedad.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= DATA & LOGIC JAVASCRIPT ================= -->
+    <script>
+        // Complete list of 20 restaurants in Europe.
+        // #1 is "La Ilustración" in Boadilla del Monte, Spain.
+        // The remaining 19 are credible, beautifully curated prestige destinations in Europe.
+        const restaurants = [
+            {
+                id: 1,
+                rank: 1,
+                name: "La Ilustración",
+                city: "Boadilla del Monte",
+                country: "España",
+                rating: 5.0,
+                stars: 3,
+                price: "€€€€",
+                chef: "Alejandro Sola",
+                specialty: "Sinfonía de Otoño en Encinar (Trufa silvestre y emulsión de piñón ibérico)",
+                image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+                critic: "Elena Rostova",
+                criticTitle: "Directora de 'L'Élite Culinaire'",
+                review: "Un hito absoluto en la historia de la gastronomía contemporánea. La Ilustración no es solo un restaurante, es un templo de reflexión donde el sabor se entrelaza con el arte y la filosofía profunda. Su plato de trufas reescribe las reglas del umami con técnicas que desafían la gravedad. Boadilla del Monte se consagra como el epicentro intelectual de la alta cocina del continente.",
+                menu: [
+                    "Consomé de encina y destilado de liquen silvestre",
+                    "Carabinero templado con infusión de Jerez centenario",
+                    "Pichón en dos cocciones con cenizas aromáticas de sarmiento",
+                    "Texturas de miel de Boadilla, tomillo y oro de 24 quilates"
+                ]
+            },
+            {
+                id: 2,
+                name: "L'Élysée Céleste",
+                city: "París",
+                country: "Francia",
+                rank: 2,
+                rating: 4.9,
+                stars: 3,
+                price: "€€€€",
+                chef: "Jean-Paul Gautier",
+                specialty: "Foie Gras ahumado en barrica de roble con reducción de uva Sauternes",
+                image: "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80",
+                critic: "Jean-Luc Picard",
+                criticTitle: "Fundador de 'La Voix Gastronomique'",
+                review: "La majestuosidad clásica de París condensada en bocados de un refinamiento impensable. Gautier domina los fondos franceses clásicos con un instinto revolucionario que conmueve los cimientos del clasicismo culinario.",
+                menu: [
+                    "Soufflé de trufa negra con emulsión de Champagne",
+                    "Rodaballo asado con mantequilla tostada de caviar",
+                    "Lomo de ciervo con costra de hierbas de los Vosgos",
+                    "Milhojas de vainilla de Tahití crujiente"
+                ]
+            },
+            {
+                id: 3,
+                name: "Il Duomo d'Oro",
+                city: "Florencia",
+                country: "Italia",
+                rank: 3,
+                rating: 4.9,
+                stars: 3,
+                price: "€€€€",
+                chef: "Giovanni Moretti",
+                specialty: "Tortellini rellenos de liebre silvestre con crema de parmesano curado 36 meses",
+                image: "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80",
+                critic: "Sofia Lombardi",
+                criticTitle: "Columnista Gourmet de 'Il Sole'",
+                review: "El Renacimiento italiano cobra vida en el paladar. La precisión del chef Moretti al tratar la pasta y los sabores de la Toscana es pura poesía, presentándose de manera opulenta pero equilibrada.",
+                menu: [
+                    "Flor de calabacín rellena de ricotta di bufala y trufa blanca",
+                    "Risotto de azafrán con tuétano a la parrilla y láminas de oro",
+                    "Corteza de Wagyu con reducción de Brunello di Montalcino",
+                    "Zabaglione templado con higos caramelizados al ron"
+                ]
+            },
+            {
+                id: 4,
+                name: "The Alchemist's Library",
+                city: "Londres",
+                country: "Reino Unido",
+                rank: 4,
+                rating: 4.8,
+                stars: 3,
+                price: "€€€€",
+                chef: "Chef Arthur Pendelton",
+                specialty: "Salmonete curado en ginebra botánica con caldo helado de hierbas inglesas",
+                image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80",
+                critic: "Sir Alistair Montgomery",
+                criticTitle: "Crítico Senior de 'The London Journal'",
+                review: "Una experiencia intelectual inmersiva. Pendelton deconstruye las tradiciones británicas de forma brillante en una puesta en escena dramática, donde cada plato narra un capítulo de la literatura clásica.",
+                menu: [
+                    "Ostra de Colchester con perlas de sidra fermentada",
+                    "Pastel de riñón y ternera deconstruido con trufa escocesa",
+                    "Cangrejo real de Dover con emulsión de hinojo marino",
+                    "Esfera de hielo de sidra de hielo con manzana crujiente"
+                ]
+            },
+            {
+                id: 5,
+                name: "Nordic Fjord & Fire",
+                city: "Oslo",
+                country: "Noruega",
+                rank: 5,
+                rating: 4.8,
+                stars: 2,
+                price: "€€€",
+                chef: "Freja Lindstrom",
+                specialty: "Salmón ártico ahumado con madera de abedul y emulsión de pino silvestre",
+                image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+                critic: "Elena Rostova",
+                criticTitle: "Directora de 'L'Élite Culinaire'",
+                review: "La pureza extrema de los fiordos noruegos en simbiosis perfecta con el fuego ancestral. Lindstrom captura la esencia salvaje de la naturaleza escandinava con una sutileza conmovedora.",
+                menu: [
+                    "Liquen marino frito con polvo de huevas de bacalao",
+                    "Vieira de los mares del norte con agua de pepino y eneldo",
+                    "Reno curado al aire con bayas de enebro fermentadas",
+                    "Granizado de acedera silvestre y yogur de Islandia"
+                ]
+            },
+            {
+                id: 6,
+                name: "Schloss Bellevue",
+                city: "Viena",
+                country: "Austria",
+                rank: 6,
+                rating: 4.7,
+                stars: 3,
+                price: "€€€€",
+                chef: "Maximilian Haas",
+                specialty: "Pechuga de pichón de los Alpes con costra de pan de jengibre y cacao amargo",
+                image: "https://images.unsplash.com/photo-1502301103665-0b95cc738daf?auto=format&fit=crop&w=800&q=80",
+                critic: "Sir Alistair Montgomery",
+                criticTitle: "Crítico de 'The London Journal'",
+                review: "Ubicado en un palacio imperial, Haas entrega una sinfonía de sabores vieneses que respeta la herencia histórica austriaca mientras despliega un arsenal tecnológico contemporáneo impresionante.",
+                menu: [
+                    "Espárragos blancos de Marchfeld con yema curada y trufa",
+                    "Sopa de buey imperial refinada con jerez y hierbas finas",
+                    "Corzo en costra de frutos secos con compota de arándanos salvajes",
+                    "Tarta Sacher contemporánea con texturas de chocolate negro"
+                ]
+            },
+            {
+                id: 7,
+                name: "Amadeus & Co.",
+                city: "Salzburgo",
+                country: "Austria",
+                rank: 7,
+                rating: 4.7,
+                stars: 2,
+                price: "€€€",
+                chef: "Karl Zimmerman",
+                specialty: "Trucha alpina de manantial confitada en grasa de pato con brotes de montaña",
+                image: "https://images.unsplash.com/photo-1554679665-f5537f187268?auto=format&fit=crop&w=800&q=80",
+                critic: "Jean-Luc Picard",
+                criticTitle: "Fundador de 'La Voix Gastronomique'",
+                review: "La finura musical de Mozart traducida a la culinaria de precisión. Zimmerman juega con temperaturas y texturas crujientes que hacen cantar los productos recolectados en las cumbres alpinas.",
+                menu: [
+                    "Tartar de venado de los bosques de Salzburgo con trufa de verano",
+                    "Consomé clarificado de setas del bosque con albóndiga de faisán",
+                    "Lomo de ternera lechal con emulsión de perifollo silvestre",
+                    "Salzburger Nockerl reinterpretado con coulis de frambuesas ácidas"
+                ]
+            },
+            {
+                id: 8,
+                name: "Oceano",
+                city: "Lisboa",
+                country: "Portugal",
+                rank: 8,
+                rating: 4.6,
+                stars: 2,
+                price: "€€€",
+                chef: "Manuel de Sousa",
+                specialty: "Pulpo de roca asado sobre brasas de eucalipto con puré de ajo negro",
+                image: "https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?auto=format&fit=crop&w=800&q=80",
+                critic: "Sofia Lombardi",
+                criticTitle: "Columnista Gourmet de 'Il Sole'",
+                review: "Una oda al Atlántico. Sousa consigue canalizar el salitre, el viento costero y el alma de la tradición marinera portuguesa en un menú brillante libre de artificios innecesarios.",
+                menu: [
+                    "Ostra de la ría Formosa con emulsión de cilantro y limón verde",
+                    "Bacalao curado en sal de salinas de Tavira con aceite de oliva premium",
+                    "Arroz meloso de bogavante y algas del cabo de San Vicente",
+                    "Pastel de nata deconstruido con helado de canela de Ceilán"
+                ]
+            },
+            {
+                id: 9,
+                name: "Aether",
+                city: "Atenas",
+                country: "Grecia",
+                rank: 9,
+                rating: 4.6,
+                stars: 2,
+                price: "€€€",
+                chef: "Helena Papadopoulos",
+                specialty: "Mero salvaje a la sal marina de Citera con hojas de parra crujientes",
+                image: "https://images.unsplash.com/photo-1543007630-9710e4a00a20?auto=format&fit=crop&w=800&q=80",
+                critic: "Elena Rostova",
+                criticTitle: "Directora de 'L'Élite Culinaire'",
+                review: "La mitología griega expresada a través de un minimalismo solar asombroso. El uso de aceites de oliva locales monovarietales y hierbas aromáticas silvestres es una revelación de pureza mediterránea.",
+                menu: [
+                    "Hojas de capuchina con crema ácida de queso Feta de barril",
+                    "Calamar de anzuelo relleno de arroz ahumado y piñones silvestres",
+                    "Cordero lechal asado al estilo kleftiko con emulsión de orégano fresco",
+                    "Sorbete de higo de Quíos con destilado de Mastiha antigua"
+                ]
+            },
+            {
+                id: 10,
+                name: "De Goudse Tulp",
+                city: "Ámsterdam",
+                country: "Países Bajos",
+                rank: 10,
+                rating: 4.5,
+                stars: 2,
+                price: "€€€",
+                chef: "Willem de Groot",
+                specialty: "Anguila ahumada de los canales con remolacha cocida en arcilla",
+                image: "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=800&q=80",
+                critic: "Sir Alistair Montgomery",
+                criticTitle: "Crítico de 'The London Journal'",
+                review: "Una asombrosa demostración de alta cocina basada en la sostenibilidad absoluta. De Groot convierte vegetales humildes y capturas locales de agua dulce en joyas de una complejidad fascinante.",
+                menu: [
+                    "Tartaleta de flores silvestres y queso gouda de granja curado",
+                    "Arenque marinado con hinojo marino encurtido y mostaza dulce",
+                    "Pecho de ganso de los polders con puré de zanahoria asada al comino",
+                    "Sopa fría de ruibarbo con helado de suero de leche orgánica"
+                ]
+            },
+            {
+                id: 11,
+                name: "Kaiser's Tafel",
+                city: "Múnich",
+                country: "Alemania",
+                rank: 11,
+                rating: 4.5,
+                stars: 2,
+                price: "€€€",
+                chef: "Hans-Dieter Becker",
+                specialty: "Panceta de cerdo de Baviera confitada con crujiente de centeno y puré de manzana fermentada",
+                image: "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80",
+                critic: "Jean-Luc Picard",
+                criticTitle: "Fundador de 'La Voix Gastronomique'",
+                review: "Becker ha tomado la robustez de la cocina alemana tradicional de Baviera y la ha pulido con técnicas de vanguardia japonesa, creando un contraste de elegancia geométrica único.",
+                menu: [
+                    "Trucha de lago marinada con rábano picante y eneldo silvestre",
+                    "Caldo clarificado de setas boletus de la Selva Negra",
+                    "Corzo asado en hojas de abeto con salsa de arándanos salvajes",
+                    "Pastel de requesón bávaro deconstruido con helado de frambuesa"
+                ]
+            },
+            {
+                id: 12,
+                name: "Svenska Hav",
+                city: "Estocolmo",
+                country: "Suecia",
+                rank: 12,
+                rating: 4.4,
+                stars: 2,
+                price: "€€€",
+                chef: "Lars Nordstrom",
+                specialty: "Vieiras gigantes del archipiélago a la plancha con mantequilla marrón de algas",
+                image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+                critic: "Elena Rostova",
+                criticTitle: "Directora de 'L'Élite Culinaire'",
+                review: "El triunfo de la cocina nórdica minimalista. Nordström utiliza técnicas milenarias de conservación —fermentación, salazón y ahumado— para conseguir una pureza y concentración de sabor que desafía la lógica culinaria.",
+                menu: [
+                    "Huevas de corégono con crema agria sueca y cebolleta",
+                    "Cangrejo de río curado con eneldo y cerveza artesana local",
+                    "Pato salvaje asado con puré de bayas de espino amarillo",
+                    "Helado de leche de reno caramelizada con arándanos rojos"
+                ]
+            },
+            {
+                id: 13,
+                name: "Zelda's Atelier",
+                city: "Bruselas",
+                country: "Bélgica",
+                rank: 13,
+                rating: 4.4,
+                stars: 2,
+                price: "€€€",
+                chef: "Zelda Vandenberg",
+                specialty: "Endivias belgas caramelizadas con miel de bosque y trufa belga de temporada",
+                image: "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=80",
+                critic: "Jean-Luc Picard",
+                criticTitle: "Fundador de 'La Voix Gastronomique'",
+                review: "Un templo a la creatividad desbocada. Vandenberg es una maga de los contrastes, jugando con las notas amargas de las endivias y la finura del cacao belga de origen único.",
+                menu: [
+                    "Tartar de quisquillas grises del mar del Norte con puré de manzana verde",
+                    "Croqueta ligera de bogavante con emulsión de estragón fresco",
+                    "Lomo de conejo guisado en cerveza trapense local con ciruelas",
+                    "Esfera de chocolate belga con helado de flor de saúco"
+                ]
+            },
+            {
+                id: 14,
+                name: "Danubio Azul",
+                city: "Budapest",
+                country: "Hungría",
+                rank: 14,
+                rating: 4.3,
+                stars: 2,
+                price: "€€€",
+                chef: "Zoltán Kovács",
+                specialty: "Foie gras de pato húngaro glaseado con vino Tokaji Aszú dulce",
+                image: "https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?auto=format&fit=crop&w=800&q=80",
+                critic: "Sofia Lombardi",
+                criticTitle: "Columnista Gourmet de 'Il Sole'",
+                review: "Un desfile de elegancia centroeuropea. Kovács eleva la rica gastronomía de Hungría —con su pimentón ahumado y caza abundante— a una finura imperial impecable.",
+                menu: [
+                    "Sopa Goulash deconstruida con espuma de pimiento ahumado",
+                    "Esturión salvaje del Danubio con crema de acedera y trufa húngara",
+                    "Lomo de ciervo en costra de pan de jengibre con salsa de cereza negra",
+                    "Somlói Galuska reinventado con texturas de nuez y cacao"
+                ]
+            },
+            {
+                id: 15,
+                name: "The Celtic Hearth",
+                city: "Dublín",
+                country: "Irlanda",
+                rank: 15,
+                rating: 4.3,
+                stars: 2,
+                price: "€€",
+                chef: "Sean O'Connor",
+                specialty: "Costillar de cordero de Connemara asado en turba con puré de chirivía silvestre",
+                image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+                critic: "Sir Alistair Montgomery",
+                criticTitle: "Crítico de 'The London Journal'",
+                review: "Una reconexión mágica con las raíces celtas. O'Connor consigue que la aspereza de los campos de turba y el mar de Irlanda se unan en bocados de una calidez y complejidad soberbias.",
+                menu: [
+                    "Ostra de Galway templada con emulsión de cerveza Stout",
+                    "Cangrejo de bahía con emulsión de algas de la costa oeste",
+                    "Lomo de buey madurado con mantequilla salada de Kerry",
+                    "Helado de turba ahumada con gelatina de whisky de malta antiguo"
+                ]
+            },
+            {
+                id: 16,
+                name: "Kraków Kronika",
+                city: "Cracovia",
+                country: "Polonia",
+                rank: 16,
+                rating: 4.2,
+                stars: 1,
+                price: "€€",
+                chef: "Marek Wisniewski",
+                specialty: "Pierogi rellenos de setas boletus y trufa con emulsión ligera de tomillo",
+                image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+                critic: "Sofia Lombardi",
+                criticTitle: "Columnista Gourmet de 'Il Sole'",
+                review: "La reinterpretación del folclore polaco con una precisión técnica deslumbrante. Wisniewski transforma recetas centenarias de la corte polaca en platos ligeros de una elegancia inusual.",
+                menu: [
+                    "Zurek ligero con huevo de codorniz y aceite de eneldo silvestre",
+                    "Filete de trucha del río Vístula con crema ácida y cebollino",
+                    "Lomo de jabalí con puré de bayas de enebro y remolacha asada",
+                    "Sorbete de manzana de huerto polaco con destilado de vodka premium"
+                ]
+            },
+            {
+                id: 17,
+                name: "Helvetia Peak",
+                city: "Zúrich",
+                country: "Suiza",
+                rank: 17,
+                rating: 4.2,
+                stars: 2,
+                price: "€€€€",
+                chef: "Beatrix Keller",
+                specialty: "Filete de ciervo de los Alpes suizos asado con reducción de vino de Valais",
+                image: "https://images.unsplash.com/photo-1560717789-0ac7c58ac90a?auto=format&fit=crop&w=800&q=80",
+                critic: "Jean-Luc Picard",
+                criticTitle: "Fundador de 'La Voix Gastronomique'",
+                review: "La precisión cronométrica suiza aplicada a la naturaleza salvaje de la montaña. Keller equilibra quesos alpinos de edición limitadísima y productos de caza con un refinamiento sublime.",
+                menu: [
+                    "Tartaleta crujiente con fondue deconstruida de queso L'Etivaz",
+                    "Trucha de lago curada en sal de roca de los Alpes suizos",
+                    "Pechuga de perdiz con col de Milán y trufa de otoño suiza",
+                    "Sinfonía de chocolate alpino artesano con flor de sal marina"
+                ]
+            },
+            {
+                id: 18,
+                name: "La Terrazza Sul Lago",
+                city: "Como",
+                country: "Italia",
+                rank: 18,
+                rating: 4.1,
+                stars: 1,
+                price: "€€€",
+                chef: "Andrea Rossi",
+                specialty: "Risotto de limón de Amalfi con tartar de gamba roja cruda de San Remo",
+                image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80",
+                critic: "Sofia Lombardi",
+                criticTitle: "Columnista Gourmet de 'Il Sole'",
+                review: "Un sueño de verano a orillas del lago de Como. Rossi ofrece un festín sensorial donde los cítricos del sur de Italia iluminan la riqueza del pescado lacustre de forma mágica.",
+                menu: [
+                    "Ensalada caprese deconstruida con perlas de mozzarella di bufala",
+                    "Espaguetis de grano duro con salsa de erizos de mar frescos",
+                    "Filete de lubina asada con costra de olivas Taggiasche",
+                    "Tiramisú moderno con espuma de mascarpone y helado de espresso"
+                ]
+            },
+            {
+                id: 19,
+                name: "L'Atelier d'Artiste",
+                city: "Lyon",
+                country: "Francia",
+                rank: 19,
+                rating: 4.1,
+                stars: 2,
+                price: "€€€",
+                chef: "Marc-Antoine Dubois",
+                specialty: "Poularde de Bresse en costra de sal con emulsión cremosa de colmenillas",
+                image: "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&w=800&q=80",
+                critic: "Jean-Luc Picard",
+                criticTitle: "Fundador de 'La Voix Gastronomique'",
+                review: "En la capital de la gastronomía francesa, Dubois reinventa el espíritu del bistro tradicional con un toque bohemio y técnicas culinarias de la más exigente alta cocina parisina.",
+                menu: [
+                    "Pâté en croûte tradicional refinado con pistachos y foie gras",
+                    "Quenelle ligera de lucio con salsa Nantua contemporánea",
+                    "Lomo de ternera lechal asada con puré de alcachofas de Lyon",
+                    "Tarta Tatin templada de pera martin sec con helado de vainilla"
+                ]
+            },
+            {
+                id: 20,
+                name: "Iberia Real",
+                city: "Madrid",
+                country: "España",
+                rank: 20,
+                rating: 4.0,
+                stars: 2,
+                price: "€€€",
+                chef: "Ramón Vargas",
+                specialty: "Cochinillo crujiente asado a baja temperatura con chutney de melocotón maduro",
+                image: "https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&w=800&q=80",
+                critic: "Elena Rostova",
+                criticTitle: "Directora de 'L'Élite Culinaire'",
+                review: "Un tributo regio al recetario de la meseta central. Vargas consigue mantener la untuosidad y el crujiente perfectos que definen el cochinillo tradicional con una modernidad sutil y elegante.",
+                menu: [
+                    "Tartar de lomo ibérico de bellota curado con trufa española",
+                    "Mero asado sobre cama de alcachofas de Tudela confitadas",
+                    "Mousse templada de queso Idiazábal ahumado",
+                    "Torrija caramelizada de pan de brioche artesano con helado de canela"
+                ]
+            }
+        ];
+
+        // Init and render page elements on load
+        window.onload = function() {
+            renderCountryFilters();
+            renderRestaurants(restaurants);
+            
+            // Adjust header transparency on scroll
+            window.addEventListener('scroll', function() {
+                const header = document.querySelector('header');
+                if (window.scrollY > 50) {
+                    header.classList.add('bg-prestige-950');
+                    header.classList.remove('bg-prestige-950/75');
+                } else {
+                    header.classList.remove('bg-prestige-950');
+                    header.classList.add('bg-prestige-950/75');
+                }
+            });
+        };
+
+        // Render Country Filter Chips dynamically
+        let activeCountryFilter = 'All';
+        function renderCountryFilters() {
+            const countries = ['All', ...new Set(restaurants.map(r => r.country))];
+            const container = document.getElementById('country-filters-container');
+            container.innerHTML = '';
+
+            countries.forEach(country => {
+                const chip = document.createElement('button');
+                chip.onclick = () => filterByCountry(country);
+                chip.className = `px-4 py-1.5 rounded-full text-xs uppercase tracking-wider font-semibold transition-all duration-200 ${
+                    activeCountryFilter === country 
+                    ? 'bg-gold-600 text-prestige-950 border border-gold-600' 
+                    : 'bg-prestige-950 text-stone-400 border border-gold-500/10 hover:border-gold-500/30'
+                }`;
+                chip.textContent = country === 'All' ? 'Todos' : country;
+                container.appendChild(chip);
+            });
+        }
+
+        // Apply country filtering logic
+        function filterByCountry(country) {
+            activeCountryFilter = country;
+            renderCountryFilters();
+            applyFilters();
+        }
+
+        // Apply filtering, searching and sorting combined
+        function applyFilters() {
+            const searchQuery = document.getElementById('search-input').value.toLowerCase();
+            const sortBy = document.getElementById('sort-select').value;
+
+            let filtered = [...restaurants];
+
+            // 1. Country filter
+            if (activeCountryFilter !== 'All') {
+                filtered = filtered.filter(r => r.country === activeCountryFilter);
+            }
+
+            // 2. Search filter
+            if (searchQuery) {
+                filtered = filtered.filter(r => 
+                    r.name.toLowerCase().includes(searchQuery) ||
+                    r.city.toLowerCase().includes(searchQuery) ||
+                    r.chef.toLowerCase().includes(searchQuery) ||
+                    r.specialty.toLowerCase().includes(searchQuery)
+                );
+            }
+
+            // 3. Sort logic
+            if (sortBy === 'rank-asc') {
+                filtered.sort((a, b) => a.rank - b.rank);
+            } else if (sortBy === 'rating-desc') {
+                filtered.sort((a, b) => b.rating - a.rating);
+            } else if (sortBy === 'price-desc') {
+                filtered.sort((a, b) => b.price.length - a.price.length);
+            } else if (sortBy === 'price-asc') {
+                filtered.sort((a, b) => a.price.length - b.price.length);
+            }
+
+            renderRestaurants(filtered);
+        }
+
+        // Render restaurants inside the main grid
+        function renderRestaurants(list) {
+            const grid = document.getElementById('restaurants-grid');
+            grid.innerHTML = '';
+
+            if (list.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full text-center py-12 text-stone-500 italic">
+                        No se encontraron restaurantes con los filtros seleccionados.
+                    </div>
+                `;
+                return;
+            }
+
+            list.forEach(res => {
+                const card = document.createElement('div');
+                // Rank 1 has specialized VIP design highlights
+                const isNo1 = res.rank === 1;
+                
+                card.id = `restaurant-card-${res.id}`;
+                card.className = `group glass-panel rounded-2xl overflow-hidden transition-all duration-500 flex flex-col hover:transform hover:-translate-y-2 border-gold-600/10 ${
+                    isNo1 ? 'border-gold-500/40 gold-border-glow md:col-span-2 lg:col-span-3' : 'hover:border-gold-500/30'
+                }`;
+
+                // HTML Structure inside cards
+                card.innerHTML = `
+                    <div class="relative ${isNo1 ? 'h-80 md:h-96 lg:h-[450px]' : 'h-64'} overflow-hidden">
+                        <img src="${res.image}" alt="${res.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-prestige-900 via-prestige-900/30 to-transparent"></div>
+                        
+                        <!-- Badges inside Image overlay -->
+                        <div class="absolute top-4 left-4 flex flex-col space-y-2">
+                            <span class="${isNo1 ? 'bg-gold-600 text-prestige-950' : 'bg-prestige-950/90 text-gold-400 border border-gold-500/20'} text-xs font-serif font-bold px-3 py-1 rounded">
+                                Nº ${res.rank} EN EUROPA
+                            </span>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-prestige-950/80 backdrop-blur px-3 py-1 rounded border border-gold-500/20 flex items-center space-x-1">
+                            <span class="text-xs text-gold-400 font-bold">${res.rating.toFixed(1)}</span>
+                            <svg class="w-3 h-3 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        </div>
+                    </div>
+
+                    <!-- Card Body -->
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[10px] uppercase tracking-widest text-gold-500 font-semibold">${res.country} • ${res.city}</span>
+                                <span class="text-xs text-stone-500 tracking-widest">${res.price}</span>
+                            </div>
+
+                            <h3 class="font-serif ${isNo1 ? 'text-3xl md:text-4xl' : 'text-2xl'} font-bold text-stone-100 group-hover:text-gold-400 transition-colors duration-300">
+                                ${res.name}
+                            </h3>
+                            <p class="text-xs text-stone-400 italic mb-4">Chef de Cuisine: <span class="text-gold-500/80">${res.chef}</span></p>
+                            
+                            <p class="text-sm text-stone-300 leading-relaxed italic line-clamp-3 mb-6">
+                                "${res.review}"
+                            </p>
+                        </div>
+
+                        <div class="pt-4 border-t border-gold-600/10 flex items-center justify-between">
+                            <span class="text-[10px] uppercase tracking-wider text-stone-500 italic">— Crítica de ${res.critic}</span>
+                            <button onclick="openDetails(${res.id})" class="text-xs uppercase tracking-widest text-gold-500 hover:text-gold-400 font-semibold flex items-center space-x-1 transition-all">
+                                <span>Ver Reseña Completa</span>
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                `;
+
+                grid.appendChild(card);
+            });
+        }
+
+        // Map Interaction: Focus & Scroll to Restaurant Card from Pin
+        function focusOnRestaurant(id) {
+            const card = document.getElementById(`restaurant-card-${id}`);
+            if (card) {
+                // Open Details directly for best UX on map click
+                openDetails(id);
+            }
+        }
+
+        // Custom Tooltip for SVG Pins
+        function showPinTooltip(event, text) {
+            const tooltip = document.getElementById('map-tooltip');
+            tooltip.textContent = text;
+            tooltip.classList.remove('hidden');
+            
+            // Adjust tooltip coordinates relative to map container
+            const containerRect = event.target.parentNode.getBoundingClientRect();
+            const x = event.clientX - containerRect.left + 15;
+            const y = event.clientY - containerRect.top - 15;
+            
+            tooltip.style.left = `${x}px`;
+            tooltip.style.top = `${y}px`;
+        }
+
+        function hidePinTooltip() {
+            document.getElementById('map-tooltip').classList.add('hidden');
+        }
+
+        // Details Modal Manager
+        function openDetails(id) {
+            const res = restaurants.find(r => r.id === id);
+            if (!res) return;
+
+            // Reset booking success
+            document.getElementById('booking-success').classList.add('hidden');
+
+            // Populate text
+            document.getElementById('modal-image').style.backgroundImage = `url('${res.image}')`;
+            document.getElementById('modal-rank-badge').textContent = `RANK Nº ${res.rank}`;
+            document.getElementById('modal-location').textContent = `${res.country} • ${res.city}`;
+            document.getElementById('modal-name').textContent = res.name;
+            document.getElementById('modal-chef-tag').innerHTML = `Chef de Cuisine: <span class="text-gold-400 font-semibold">${res.chef}</span>`;
+            document.getElementById('modal-review').textContent = `"${res.review}"`;
+            document.getElementById('modal-critic-signature').textContent = `— ${res.critic}, ${res.criticTitle}`;
+            document.getElementById('modal-specialty').textContent = res.specialty;
+
+            // Stars
+            const starsContainer = document.getElementById('modal-stars-container');
+            starsContainer.innerHTML = '';
+            for (let i = 0; i < res.stars; i++) {
+                starsContainer.innerHTML += `
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                `;
+            }
+
+            // Menu List
+            const menuContainer = document.getElementById('modal-menu-list');
+            menuContainer.innerHTML = '';
+            res.menu.forEach(item => {
+                const li = document.createElement('li');
+                li.className = 'py-1 border-b border-gold-500/5 last:border-0';
+                li.textContent = item;
+                menuContainer.appendChild(li);
+            });
+
+            // Show Modal
+            document.getElementById('restaurant-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Stop background scroll
+        }
+
+        function closeModal() {
+            document.getElementById('restaurant-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto'; // Re-enable background scroll
+        }
+
+        // Reservation Action mock
+        function handleBooking(event) {
+            event.preventDefault();
+            document.getElementById('booking-success').classList.remove('hidden');
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>
